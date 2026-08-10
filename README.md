@@ -1,16 +1,70 @@
-# React + Vite
+# Hora do Buffet
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+> Site institucional desenvolvido para uma empresa especializada em
+> eventos e experiências gastronômicas.
 
-Currently, two official plugins are available:
+## ✨ Sobre o projeto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+O **Hora do Buffet** é um site institucional desenvolvido com foco em
+apresentação da marca, experiência visual e geração de contatos comerciais.
 
-## React Compiler
+O projeto apresenta a empresa, sua história, tipos de eventos atendidos,
+gastronomia, galeria de imagens e depoimentos de clientes, além de
+integração direta com o WhatsApp para solicitação de orçamento.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🎯 Objetivos
 
-## Expanding the Oxlint configuration
+- Apresentar a identidade da empresa de forma profissional
+- Destacar os principais serviços e tipos de eventos
+- Apresentar a gastronomia e o portfólio
+- Exibir depoimentos de clientes
+- Facilitar o contato com potenciais clientes
+- Criar uma experiência responsiva para desktop e dispositivos móveis
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🚀 Funcionalidades
+
+- [x] Landing page institucional
+- [x] Design responsivo
+- [x] Hero section
+- [x] Navegação por seções
+- [x] Apresentação institucional
+- [x] Seção de eventos
+- [x] Galeria de imagens
+- [x] Depoimentos de clientes
+- [x] Integração com WhatsApp
+- [x] Botões de solicitação de orçamento
+- [x] Footer institucional
+- [x] Animações e efeitos de interação
+- [x] Build otimizado para produção
+
+## 🛠️ Tecnologias
+
+- React
+- Vite
+- JavaScript
+- Tailwind CSS
+- Lucide React
+- Vercel
+
+## 📁 Estrutura
+
+```text
+src/
+├── assets/
+│   ├── events/
+│   └── images/
+│
+├── components/
+│   └── Navbar.jsx
+│
+├── sections/
+│   ├── Hero.jsx
+│   ├── About.jsx
+│   ├── Services.jsx
+│   ├── Gallery.jsx
+│   ├── Testimonials.jsx
+│   └── Footer.jsx
+│
+├── App.jsx
+├── main.jsx
+└── index.css
